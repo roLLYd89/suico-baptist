@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Mt. Moriah Baptist Church</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="home.html" class="brand">
+        <div>
+          <span class="brand-title">MT. MORIAH</span>
+          <span class="brand-sub">BAPTIST CHURCH • EST. 2017</span>
+        </div>
+      </a>
+      <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+      <ul class="nav-links">
+        <li><a href="home.html" class="active">Home</a></li>
+        <li><a href="pastor.html">Message from the Pastor</a></li>
+        <li><a href="history.html">History</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="org-structure.html">Organizational Structure</a></li>
+        <li><a href="contact.html">Contact / Locations</a></li>
+        <li><a href="index.html" class="btn-portal">Members Portal</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="page-header" style="padding: 5.5rem 1.5rem;">
+      <p style="color: var(--gold); letter-spacing: 2px; font-size: 0.8rem; text-transform: uppercase; margin-bottom: 0.75rem;">
+        Fundamental • Independent • Soulwinning
+      </p>
+      <h1 style="font-size: 2.8rem; margin-bottom: 1rem;">MT. MORIAH BAPTIST CHURCH</h1>
+      <p style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.3rem; color: var(--text-light); margin-bottom: 2rem;">
+        "Thy word is a lamp unto my feet, and a light unto my path." — Psalm 119:105
+      </p>
+      <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <a href="contact.html" class="btn-gold">Plan Your Visit</a>
+        <a href="pastor.html" class="btn-outline">Pastor's Message</a>
+      </div>
+    </section>
+
+    <!-- Worship Schedule -->
+    <section class="container">
+      <h2 style="font-family: 'Cinzel', serif; color: var(--gold); text-align: center; margin-bottom: 2rem;">Weekly Worship Schedule</h2>
+      <div class="grid-3">
+        <div class="card" style="text-align: center;">
+          <h3 style="color: var(--gold); margin-bottom: 0.5rem;">Sunday School</h3>
+          <p style="font-size: 1.25rem; font-weight: 600; margin-bottom: 0.5rem;">8:30 AM – 9:30 AM</p>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Bible classes for kids, youth, and adults.</p>
+        </div>
+        <div class="card" style="text-align: center;">
+          <h3 style="color: var(--gold); margin-bottom: 0.5rem;">Sunday Morning Worship</h3>
+          <p style="font-size: 1.25rem; font-weight: 600; margin-bottom: 0.5rem;">9:45 AM – 11:30 AM</p>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Congregational hymn singing and preaching of God's Word.</p>
+        </div>
+        <div class="card" style="text-align: center;">
+          <h3 style="color: var(--gold); margin-bottom: 0.5rem;">Midweek Prayer & Bible Study</h3>
+          <p style="font-size: 1.25rem; font-weight: 600; margin-bottom: 0.5rem;">Wednesday • 6:30 PM</p>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Corporate prayer and verse-by-verse Bible study.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2017–2026 <span>Mt. Moriah Baptist Church</span>. Fundamental • Independent • Soulwinning.</p>
+  </footer>
+
+</body>
+</html>
