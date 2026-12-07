@@ -244,6 +244,14 @@ footer span {
   color: var(--gold);
 }
 
+.hero-logo {
+  width: 170px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1.25rem;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45));
+}
+
 /* --- RESPONSIVE --- */
 @media (max-width: 900px) {
   .menu-toggle {
@@ -266,6 +274,6 @@ footer span {
   }
 }
 
-@media (max-width: 600px) {
-
-}
+.hero-logo {
+    width: 135px;
+  }
